@@ -1,5 +1,5 @@
 ### Big update 
-##Wielka aktualizacja
+**Wielka aktualizacja**:
 
 Jasne, oto opisy gry po angielsku i po polsku:
 
