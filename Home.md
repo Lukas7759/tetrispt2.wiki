@@ -1,3 +1,17 @@
+##2024.11.19 Update
+---
+**Polski**
+
+Zmieniono wygląd motywu jasnego i ciemnego , motyw zmienia się automatycznie
+w zależności od ustawień systemowych 
+
+
+**Eanglish**
+
+Changed the look of light and dark theme, theme changes automatically
+depending on system settings
+
+---
 ### Big update 
 **Wielka aktualizacja**:
 
